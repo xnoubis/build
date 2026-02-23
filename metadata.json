@@ -1,0 +1,5 @@
+{
+  "name": "The Interactive Builder",
+  "description": "A rapid prototyping engine that transforms concepts into working artifacts immediately. Implements the 'Builder' agent persona.",
+  "requestFramePermissions": []
+}
